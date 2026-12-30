@@ -13,7 +13,7 @@
 ⸻
 
 🎨 Project Previews & Source Code
-<p align="center">
+<p align="left">
   <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/My-Social-Media.png" width="300" alt="My Social Media Project">
   <br>
   <strong>My Social Media.html</strong>
