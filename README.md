@@ -14,7 +14,7 @@
 
 🎨 Project Previews & Source Code
 <p align="center">
-  <img src="Project-Images/My%20Social%20Media%20.png" width="600" alt="My Social Media Project">
+  <img src="./Project-Images/My-Social-Media.png" width="600" alt="My Social Media Project">
   <br>
   <strong>My Social Media.html</strong>
 </p>
