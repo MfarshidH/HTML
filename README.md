@@ -13,12 +13,12 @@
 ⸻
 
 🎨 Project Previews & Source Code
-<table border="1“>
+<table border="0">
   <tr>
     <td align="center" width="220">
-      <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/My-Social-Media.png" width="200" alt="My Social Media Project">
-      <br>
       <strong>My Social Media.html</strong>
+      <br><br>
+      <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/My-Social-Media.png" width="200" alt="My Social Media Project">
     </td>
   </tr>
 </table>
