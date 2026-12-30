@@ -14,9 +14,13 @@
 
 🎨 Project Previews & Source Code
 <div align="left">
-  <div>
-    <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/My-Social-Media.png" width="150" alt="My Social Media Project">
-    <p align="center" style="width:150px;">
+  <div style="width: 200px;">
+    <img
+      src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/My-Social-Media.png"
+      width="200"
+      alt="My Social Media Project"
+    >
+    <p align="center">
       <strong>My Social Media.html</strong>
     </p>
   </div>
