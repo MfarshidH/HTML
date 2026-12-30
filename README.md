@@ -13,11 +13,12 @@
 ⸻
 
 🎨 Project Previews & Source Code
-<p align="left">
+<div align="left">
   <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/My-Social-Media.png" width="300" alt="My Social Media Project">
-  <br>
-  <strong>My Social Media.html</strong>
-</p>
+  <p align="center">
+    <strong>My Social Media.html</strong>
+  </p>
+</div>
 
 <div align="center">
 
