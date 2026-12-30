@@ -12,6 +12,27 @@
 
 ⸻
 
+🎨 Project Previews & Source Code
+
+<div align="center">
+
+✨ Explore My Work!
+
+</div>
+
+The images displayed below are visual previews of my HTML projects.
+
+📌 How to explore each project:
+
+1. 🖼️ Browse the project previews below.
+2. 🔎 Find the matching project name in the repository’s file list above.
+3. 💻 Click the corresponding HTML file to view its source code.
+4. 🚀 Explore the code and discover how each project is built!
+
+💡 Each preview corresponds to an HTML file with the same project name.
+
+⸻
+
 📂 About This Repository
 
 Welcome to my HTML workspace!
@@ -20,13 +41,11 @@ This repository is dedicated to my HTML projects, experiments, and practical exe
 
 Here, you can explore my work, follow my progress, and discover different projects I’ve built along my learning journey.
 
-🗂️ How to Explore
+🗂️ How to Navigate
 
-To make navigation easier, please follow these simple instructions:
-
-* 📄 Single File: If you see an HTML file directly in this repository, that file represents the complete project.
-* 📁 Project Folder: If you see a folder, click on it to explore the project files inside.
-* 🧩 Multiple Files: Some projects contain multiple files, such as HTML, CSS, JavaScript, images, and other resources.
+* 📄 Single HTML File: The file contains the complete project.
+* 📁 Project Folder: Click the folder to explore its contents.
+* 🧩 Multiple Files: Some projects include HTML, CSS, JavaScript, images, and other resources.
 
 🎯 My Goals
 
