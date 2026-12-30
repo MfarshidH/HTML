@@ -13,6 +13,11 @@
 ⸻
 
 🎨 Project Previews & Source Code
+<p align="center">
+  <img src="project-images/My%20Social%20Media.png" width="600" alt="My Social Media Project">
+  <br>
+  <strong>My Social Media.html</strong>
+</p>
 
 <div align="center">
 
