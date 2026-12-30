@@ -14,15 +14,12 @@
 
 🎨 Project Previews & Source Code
 <div align="left">
-  <table>
-    <tr>
-      <td align="center" style="border: 2px solid #5865F2; border-radius: 12px; padding: 8px;">
-        <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/My-Social-Media.png" width="300" alt="My Social Media Project">
-        <br><br>
-        <strong>My Social Media.html</strong>
-      </td>
-    </tr>
-  </table>
+  <div>
+    <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/My-Social-Media.png" width="150" alt="My Social Media Project">
+    <p align="center" style="width:150px;">
+      <strong>My Social Media.html</strong>
+    </p>
+  </div>
 </div>
 
 <div align="center">
